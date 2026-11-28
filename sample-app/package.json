@@ -1,0 +1,12 @@
+{
+  "name": "flagsmith-reaper-sample-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Realistic Node.js demo app with Flagsmith feature flags for flagsmith-reaper",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@flagsmith/flagsmith": "^4.0.0"
+  }
+}
