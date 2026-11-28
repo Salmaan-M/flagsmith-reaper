@@ -41,3 +41,4 @@ function runSearch(query, catalog = []) {
 }
 
 module.exports = { runSearch };
+
